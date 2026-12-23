@@ -31,9 +31,6 @@ keymap("n", "L", ":BufferLineCycleNext<CR>", opts)
 keymap("n", "<leader>e", ":NvimTreeFocus<CR>", opts)
 keymap("n", "<leader>b", ":NvimTreeToggle<CR>", opts)
 
-keymap("n", "<C-e>", ":TagbarOpenAutoClose<CR>", opts)
-keymap("n", "<C-b>", ":TagbarToggle<CR>", opts)
-
 keymap("n", "<leader>q", ":q<CR>", opts)
 keymap("n", "qq", ":Bdelete<CR>", opts)
 
@@ -77,3 +74,7 @@ keymap("n", "<leader>rg", "<cmd>lua require('telescope.builtin').live_grep()<cr>
 -- Navigation
 keymap("n", "]c", "&diff ? ']c' : '<cmd>Gitsigns next_hunk<CR>'", opts)
 keymap("n", "[c", "&diff ? '[c' : '<cmd>Gitsigns prev_hunk<CR>'", opts)
+
+-- LSP --
+keymap("n", "<leader>r", ":LspRestart<CR>", opts)
+keymap("n", "<leader>t", ":TagbarToggle f<CR>", opts)

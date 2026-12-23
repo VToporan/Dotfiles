@@ -23,6 +23,10 @@ config.setup()
 lspconfig.clangd.setup{
     on_attach = require("user.lsp.handlers").on_attach,
     capabilities = require("user.lsp.handlers").capabilities,
+    cmd = {
+        "clangd",
+        "--offset-encoding=utf-16",
+    },
 }
 
 lspconfig.cmake.setup{

@@ -17,3 +17,30 @@ margin-right: 1px;
 }
 
 #sidebar-header{ display: none }
+
+#tabbrowser-tabs { 
+  visibility: collapse !important;
+}
+
+#sidebar-header {
+  visibility: collapse !important;
+}
+
+*|sidebar-panel-header,
+#sidebar-panel-header,
+#sidebar-header {
+  display: none !important;
+}
+
+#TabsToolbar {
+  visibility: collapse !important;
+}
+
+#PersonalToolbar {
+  display: none !important;
+}
+
+#nav-bar {
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
